@@ -5,6 +5,7 @@ window that sleeps (no player running) until you click it. Where you stopped is 
 continues there. No browser, no ads, no account needed.
 
 **Download:** the newest installer is on the [Releases page](../../releases/latest) (`LiteTube-Setup-<version>.exe`).
+For Android phones: `LiteTube-Android-<version>.apk` on the [Releases page](../../releases) (see *Android* below).
 
 ## Install
 
@@ -33,7 +34,22 @@ menu choose *yt-dlp > Use my browser's YouTube cookies* (Firefox works best).
 
 LiteTube's log is in `%APPDATA%\LiteTube\logs\litetube.log`.
 
+## Android
+
+LiteTube for Android keeps the same kind of queue on the phone: videos you share to it (*Share* > *Add to LiteTube* in
+the YouTube app or the browser) or copy, looked up ahead so they start at once, playing in the background with the
+lock screen's controls or in a small window, with sponsor reads skipped.
+
+1. On the phone, open the [Releases page](../../releases), find the newest *LiteTube for Android* release and tap
+   `LiteTube-Android-<version>.apk`.
+2. Open the downloaded file. Android asks once to allow installing apps from your browser (or file manager): allow it.
+3. Android 8 or newer, 64-bit ARM (nearly every phone of the last eight years).
+
+New versions are offered inside the app (menu > *Check for a new version* too); Android asks you to confirm each
+install. Your PC's queue can be brought over: on the PC, menu > *Export queue, favorites and channels...*;
+on the phone, menu > *Import a library*.
+
 ## Licences
 
-LiteTube is MIT-licensed (LICENSE). It bundles mpv (GPL), yt-dlp (Unlicense) and Deno (MIT) unchanged; see
-THIRD_PARTY_NOTICES.md for their sources.
+LiteTube is MIT-licensed (LICENSE). It bundles mpv (GPL), yt-dlp (Unlicense) and Deno (MIT) unchanged; the Android
+app bundles yt-dlp and Python (Chaquopy). See THIRD_PARTY_NOTICES.md for their sources.
