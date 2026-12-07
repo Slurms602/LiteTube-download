@@ -37,8 +37,10 @@ LiteTube's log is in `%APPDATA%\LiteTube\logs\litetube.log`.
 ## Android
 
 LiteTube for Android keeps the same kind of queue on the phone: videos you share to it (*Share* > *Add to LiteTube* in
-the YouTube app or the browser) or copy, looked up ahead so they start at once, playing in the background with the
-lock screen's controls or in a small window, with sponsor reads skipped.
+the YouTube app or the browser) or copy, or find in it (type words in the box at the top to search YouTube; a video's
+menu has *More from* its channel; the *New* tab lists the new videos of the channels you follow), looked up ahead so
+they start at once, playing in the background with the lock screen's controls or in a small window, with sponsor
+reads skipped.
 
 1. On the phone, open the [Releases page](../../releases), find the newest *LiteTube for Android* release and tap
    `LiteTube-Android-<version>.apk`.
