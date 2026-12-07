@@ -20,3 +20,18 @@ mpv's source code for the bundled version is available at https://github.com/mpv
 
 LiteTube's own code is MIT-licensed (LICENSE). Parts of it (the JSON reader, the log, the player's IPC client and the
 process job handling) are adapted from LiteView (MIT, Copyright (c) 2026 Deezy) and LiteView Enhanced.
+
+## LiteTube for Android
+
+| Part | Licence | Source |
+|---|---|---|
+| yt-dlp (its release zip, unchanged; updates itself) | The Unlicense (it includes yt-dlp-ejs, The Unlicense, and its bundled meriyah and astring, ISC and MIT) | https://github.com/yt-dlp/yt-dlp |
+| Python 3.13 (through Chaquopy), with OpenSSL, SQLite, libffi, xz | PSF-2.0; Chaquopy MIT; OpenSSL Apache-2.0; SQLite public domain; libffi MIT; xz 0BSD/public domain | https://github.com/chaquo/chaquopy |
+| AndroidX (Media3/ExoPlayer, Compose, JavaScriptEngine, Core, Activity, Lifecycle) | Apache-2.0 | https://developer.android.com/jetpack/androidx |
+| Kotlin standard library, kotlinx.coroutines, kotlinx.serialization | Apache-2.0 | https://github.com/JetBrains/kotlin |
+| OkHttp, Okio | Apache-2.0 | https://github.com/square/okhttp |
+| Coil | Apache-2.0 | https://github.com/coil-kt/coil |
+| Guava (through Media3) | Apache-2.0 | https://github.com/google/guava |
+
+YouTube's JavaScript challenges are solved by yt-dlp's own solver in the phone's WebView JavaScript engine (V8, part of
+Android System WebView, not bundled).
