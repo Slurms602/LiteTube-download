@@ -48,8 +48,20 @@ reads skipped.
 3. Android 8 or newer, 64-bit ARM (nearly every phone of the last eight years).
 
 New versions are offered inside the app (menu > *Check for a new version* too); Android asks you to confirm each
-install. Your PC's queue can be brought over: on the PC, menu > *Export queue, favorites and channels...*;
-on the phone, menu > *Import a library*.
+install.
+
+## Sync between your PC and phone
+
+LiteTube 0.5.0 for Windows and LiteTube 0.2.1 for Android keep each other in step: the queue (in its order, where each
+video was left), the watched list, favorites, "listen only" and followed channels.
+
+1. On one device, open the menu > *Sync with my other devices* > *Start syncing* (on the PC: *This is my first
+   device: make a code*). It shows a code like `ABCD-EFGH-...`.
+2. On each other device, the same menu entry: enter that code and press *Join*. On the phone, *Send* shares the code
+   (to yourself by email or a chat), and *Copy* on the PC puts it on the clipboard.
+
+Each person has their own code: keep it to yourself, it opens your lists. What is sent is encrypted with it, so
+LiteTube's sync server cannot read it. Friends make their own code on their own devices.
 
 ## Licences
 
